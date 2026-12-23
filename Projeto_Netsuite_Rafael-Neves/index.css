@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #edf1f4;
+  --surface: #ffffff;
+  --surface-2: #f6f8f9;
+  --ink: #102636;
+  --muted: #5a6d7a;
+  --line: #d3dde3;
+  --navy: #123c5a;
+  --navy-deep: #0b2a41;
+  --teal: #0e7c7b;
+  --teal-soft: #e0f0ef;
+  --amber: #b7791f;
+  --amber-soft: #fbf0d9;
+  --red: #c74634;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--ink); font-family: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif; }
+.mono { font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace; }
