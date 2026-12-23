@@ -1,0 +1,5 @@
+﻿External ID,Item Name,Display Name,Type,Use Serial Numbers,Sales Price,Location
+ITEM001,EQ-MON-001,Monitor Multiparametrico,Inventory Item,Yes,18500,Matriz RJ
+ITEM002,EQ-VENT-001,Ventilador Pulmonar,Inventory Item,Yes,42000,Matriz RJ
+ITEM003,EQ-ECG-001,Eletrocardiografo 12 Canais,Inventory Item,Yes,9800,Matriz RJ
+ITEM004,ACC-CABO-001,Cabo de ECG,Inventory Item,No,450,Matriz RJ

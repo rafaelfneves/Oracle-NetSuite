@@ -1,0 +1,63 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2893 >>
+stream
+0.05 0.49 0.48 rg 0 812 612 6 re f
+BT /F2 19 Tf 0.07 0.24 0.35 rg 48 770.0 Td (Oracle NetSuite - Projeto de Estudo) Tj ET
+BT /F1 11 Tf 0.35 0.43 0.48 rg 48 743.0 Td (Rafael Neves | Equipamentos Medicos com Numero de Serie) Tj ET
+BT /F2 13 Tf 0.05 0.49 0.48 rg 48 724.0 Td (Objetivo) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 710.5 Td (Simular, em sandbox, o ciclo de uma empresa que vende equipamentos medicos) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 686.0 Td (rastreados por numero de serie: cadastro, estoque, venda, expedicao e faturamento.) Tj ET
+BT /F2 13 Tf 0.05 0.49 0.48 rg 48 667.0 Td (CSV Import \(dados mestres\)) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 653.5 Td (- customers.csv: 3 hospitais/clinicas \(External ID CUST001-CUST003\)) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 640.0 Td (- items.csv: 3 equipamentos com Use Serial Numbers = Yes + 1 acessorio sem serie) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 626.5 Td (- vendors.csv: 2 fornecedores \(MedSupply Brasil, TechMed Import\)) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 613.0 Td (- inventory_serial.csv: saldo inicial com os seriais MON2026001, MON2026002,) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 588.5 Td (  VENT2026001 e ECG2026001 na Matriz RJ) Tj ET
+BT /F2 13 Tf 0.05 0.49 0.48 rg 48 569.5 Td (Fluxo principal) Tj ET
+BT /F2 11 Tf 0.06 0.15 0.21 rg 48 555.5 Td (Sales Order -> Item Fulfillment \(informa a serie\) -> Invoice) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 542.0 Td (Exemplo: Hospital Santa Clara compra 1 monitor EQ-MON-001 \(R$ 18.500\); na) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 517.5 Td (expedicao o serial MON2026001 e vinculado ao pedido e ao cliente.) Tj ET
+BT /F2 13 Tf 0.05 0.49 0.48 rg 48 498.5 Td (Saved Searches) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 485.0 Td (- Estoque baixo: Item + Quantity Available < 5) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 471.5 Td (- Pedidos pendentes: Sales Order + Status = Pending Fulfillment) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 447.0 Td (- Equipamentos por cliente: Serial Number + Customer) Tj ET
+BT /F2 13 Tf 0.05 0.49 0.48 rg 48 428.0 Td (SuiteFlow) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 403.5 Td (Sales Order acima de R$ 10.000 vai para aprovacao do gerente antes do fulfillment.) Tj ET
+BT /F2 13 Tf 0.05 0.49 0.48 rg 48 384.5 Td (SuiteScript 2.1 - User Event \(beforeSubmit\)) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 371.0 Td (Valida se o numero de serie foi preenchido em cada linha do item; se faltar,) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 346.5 Td (lanca N/error e impede salvar o registro.) Tj ET
+BT /F2 13 Tf 0.05 0.49 0.48 rg 48 327.5 Td (O que aprendi) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 314.0 Td (Saved Search monto igual SQL: criterio, filtro e coluna de resultado. O serial) Tj ET
+BT /F1 10.5 Tf 0.06 0.15 0.21 rg 48 300.5 Td (conecta estoque, venda e cliente - e a base da rastreabilidade pos-venda.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003196 00000 n 
+0000003266 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3341
+%%EOF
